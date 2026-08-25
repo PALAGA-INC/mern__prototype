@@ -1,0 +1,123 @@
+
+
+
+:root {
+  --alfa: #0d1c23;
+  --beta: #797a7a;
+  --charlie: #a5a6a7;
+  --delta: #f6f6f6;
+  --echo: #f4f4f4;
+  --main: #004c3f;
+  --secondary: #ffcb67;
+  --green: #002e25;
+  --red: #e8363f;
+  --grey: #e9ecec;
+  --active: #e2e2e2;
+  --blue: rgb(12, 97, 255);
+
+  --radius: 15px;
+
+  --container__shadow: 0px 0px 4px rgba(220, 220, 220, 0.851);
+  --btn__shadow: 0px 0px 6px rgba(53, 134, 255, 0.42);
+  --nav__shadow: 0px 0px 6px rgba(29, 74, 23, 0.393);
+  --load__basic: 0.7s cubic-bezier(0.39, 0.58, 0.57, 1) pageShow;
+
+  --ps__r: apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --ps__b: apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --rb__r: apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --rb__b: apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  --rb__l: apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+    Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+
+
+}
+
+@keyframes pageShow {
+  0% {
+    transform: translateY(5%);
+    opacity: 10%;
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  user-select: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--echo);
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+ul li {
+  list-style: none;
+}
+
+button {
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.App input:focus {
+  background-color: var(--active);
+}
+.App input {
+  color: var(--beta);
+}
+
+::-webkit-scrollbar {
+  width: 0;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+
+@import url("../styles/Header.css");
+
+@import url("../styles/Navbar.css");
+
+@import url("../styles/Banner.css");
+
+@import url("../styles/Signup.css");
+
+@import url("../styles/Login.css");
+
+@import url("../styles/ForgotPassword.css");
+
+@import url("../styles/ResetPassword.css");
+
+@import url("../styles/Profile.css");
+
+@import url("../styles/CreateProducts.css");

@@ -1,0 +1,42 @@
+.header {
+   background-color: var(--alfa);
+   color: var(--echo);
+   font-size: 11px;
+}
+
+.header a {
+   color: var(--echo);
+}
+
+.header .header__wrapper{
+   display: flex;
+   justify-content: space-between;
+   max-width: 100%;
+   padding: 9px 30px;
+}
+
+.header__wrapper div{
+   display: flex;
+   align-items: center;
+   margin: 0 5px;
+}
+
+.email {
+   flex: 1;
+}
+
+.email > img , .phone > img {
+   margin-right: 4.7px;
+}
+
+@media (max-width : 600px ) {
+   .header{
+     display: none;
+   }  
+}
+@media (min-width : 768px ) {
+   .header__wrapper {
+      width: 1200px;
+      margin: 0 auto;
+   }  
+}

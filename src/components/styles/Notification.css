@@ -1,0 +1,135 @@
+/* @keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.msg__body__open {
+  animation: 0.3s cubic-bezier(0.075, 0.82, 0.165, 1) slideInFromRight;
+}
+
+.msg__body__open {
+  position: absolute;
+  top: 100px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  z-index: 203;
+}
+
+.msg__body__open button {
+  position: absolute;
+  right: 0;
+  padding: 20px 15px;
+}
+
+.msg__body__open button:hover {
+  background-color: rgba(255, 255, 255, 0.185);
+}
+
+@keyframes slideOutFromLeft {
+  0% {
+    opacity: 100%;
+  }
+  100% {
+    display: none;
+  }
+}
+
+.msg__body__close {
+  animation: 1s slideOutFromLeft;
+}
+
+.msg__body__close {
+  position: absolute;
+  top: 100px;
+  right: 30px;
+  opacity: 0%;
+  align-items: center;
+  overflow: hidden;
+}
+
+.msg__body__close button {
+  position: absolute;
+  right: 0;
+  padding: 20px 15px;
+}
+
+.msg__body__close button:hover {
+  background-color: rgba(255, 255, 255, 0.185);
+}
+
+.msg__container {
+  padding: 15px 60px 15px 30px;
+  border-radius: 5px;
+  font-family: var(--ps__b);
+  color: var(--echo);
+  font-size: 12px;
+  line-height: 17px;
+  position: relative;
+  transition: 0.4s ease-in-out;
+}
+.msg__container a {
+  font-family: var(--ps__b);
+  color: var(--red);
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.err {
+  background-color: var(--red);
+}
+
+.success {
+  background-color: var(--blue);
+} */
+
+
+@keyframes slideOpen {
+  0% {
+    right: -500px;
+    display: none;
+  }
+  10% {
+    right: 50px;
+    display: block;
+  }
+  90% {
+    right: 50px;
+    display: block;
+  }
+  100% {
+    right: -500px;
+    display: none;
+  }
+}
+
+.msg__body__open {
+  animation: 3s  slideOpen;
+}
+
+.notif__body {
+  position: fixed;
+  bottom: 50px;
+  right: -500px;
+  background-color: #97979737;
+  padding: 10px 100px 12px 12px;
+  box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.17);
+}
+.notif__body .msg__container{
+  line-height: 25px;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  font-family: var(--ps__b);
+}
+
+.notif__body img {
+  transform: translateY(5px);
+  margin-right: 12px;
+}
+
+

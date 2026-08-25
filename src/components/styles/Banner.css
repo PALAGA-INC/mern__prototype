@@ -1,0 +1,291 @@
+.banner {  
+   animation: var(--load__basic);
+ }
+
+.banner__wrapper{
+   display: grid;
+   gap: 23px;
+   grid-template-columns: repeat(3, 1fr);
+   grid-template-rows: repeat(2, auto);
+   padding: 20px 30px;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+.sneaker__wrapper,
+.shirt__wrapper{
+   background-color: var(--echo);
+   box-shadow: var(--container__shadow);
+   border-radius: var(--radius);
+}
+
+.jacket__wrapper{
+   background-color: var(--main);
+   border: 1px solid var(--secondary);
+   border-radius: var(--radius);
+   
+   box-shadow: var(--container__shadow);
+}
+
+.sneaker__image,
+.jacket__image,
+.shirt__image{
+   max-width: 336px;
+   padding: 20px 0;
+}
+
+.sneaker__message,
+.jacket__message,
+.shirt__message{
+   max-width: 336px;
+   padding: 25px;
+}
+
+.sneaker__wrapper{
+   display: flex;
+   flex-direction: column;
+   grid-column: 1/2;
+   grid-row: 1/3;
+   justify-content: space-around;
+   align-items: center;
+}
+
+.jacket__wrapper{
+   display: flex;
+   flex-direction: row-reverse;
+   grid-column: 2/4;
+   grid-row: 1/2;
+   justify-content: space-around;
+   align-items: center;
+}
+
+.shirt__wrapper{
+   display: flex;
+   grid-column: 2/4;
+   grid-row: 2/3;
+   justify-content: space-around;
+   align-items: center;
+}
+
+.banner__wrapper .jacket__message h2{
+   color: var(--echo);
+}
+
+.banner__wrapper h2 span{
+   color: var(--secondary);
+}
+
+.banner__wrapper .sneaker__wrapper h2 span,
+.banner__wrapper .shirt__wrapper h2 span{
+   color: var(--main);
+}
+
+.sneaker__message a,
+.jacket__message a,
+.shirt__message a{
+   background-color: var(--main);
+   color: var(--echo);
+   font-size: 14px;
+   padding:  7.5px 27px 10px;
+   border-radius: 30px;
+   cursor: pointer;
+   display: inline-block;
+}
+
+.jacket__message a{
+   background-color: var(--green);
+   color: var(--echo);
+   border: 1px solid var(--secondary);
+}
+
+.banner__wrapper p{
+   font-family: var(--rb__l);
+   font-size: 14px;
+   color: var(--charlie);
+   padding-bottom: 20px;
+ }
+ 
+ .banner__wrapper h2{
+   font-family: var(--rb__b);
+   font-size: 28px;  
+   padding-bottom: 10px;
+   line-height: 27px;
+   color: var(--main);
+ }
+ 
+ h6{
+   font-family: var(--rb__l);
+   font-size: 13px;
+   color: var(--charlie);
+   font-weight: 100;
+   padding-bottom: 28px;
+ }
+ 
+.extra__banner{
+   display: grid;
+   gap: 23px;
+   grid-template-columns: 25% 25% 1fr;
+   max-width: 1200px;
+   margin: 0 auto;
+   padding: 0 30px;
+}
+
+.extra__banner > div{
+   box-shadow: var(--container__shadow);
+   padding: 20px 35px;
+   border-radius: var(--radius);
+}
+
+.secure,
+.feedback{
+   background-color: var(--echo);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+
+.offer{
+   background-color: var(--main);
+   border: 1px solid var(--secondary);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.offer .offer__message{
+   max-width: 280px;
+}
+
+.offer img{
+   max-width: 200px;
+}
+
+.extra__banner h3{
+   font-family: var(--rb__b);
+   font-size: 20px; 
+   line-height: 27px;
+   padding-top:  5px;
+   color: var(--alfa);
+ }
+
+ .extra__banner h4{
+   font-family: var(--rb__r);
+   padding:  5px 0;
+   color: var(--charlie);
+   font-size: 12px;
+   font-weight: 100;
+ }
+
+ .offer p{
+   font-family: var(--rb__l);
+   font-size: 12px;
+   color: var(--charlie);
+   padding-bottom: 15px;
+ }
+
+ .offer h2{
+   font-family: var(--rb__b);
+   font-size: 28px;  
+   padding-bottom: 5px;
+   line-height: 27px;
+   color: var(--echo);
+ }
+
+ .offer span{
+   font-family: var(--rb__l);
+   font-size: 13px;
+   color: var(--charlie);
+   font-weight: 100;
+   padding-top: 10px;
+   display: block;
+ }
+
+   #marked{
+    color: var(--secondary);
+    text-decoration: line-through;
+ }
+
+
+
+ @media (max-width : 600px ) {
+   .banner__wrapper{
+      padding: 20px 25px;
+      max-width: 400px;
+   }
+
+   .sneaker__wrapper,
+   .jacket__wrapper,
+   .shirt__wrapper{
+      flex-wrap: wrap;
+   }
+   
+  .extra__banner{
+     display: flex;
+     flex-wrap: wrap;
+  }
+
+  .secure, .feedback{
+     margin: 0 auto;
+     width: 300px;
+     max-height: 150px;
+  }
+
+   .offer{
+      display: flex;
+      flex-wrap: wrap-reverse;
+      max-width: 300px;
+      margin: 0 auto;
+   }
+   
+   
+}
+
+
+@media (max-width : 947px ) {
+   .banner__wrapper{  
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(3, auto);
+      column-gap: 0;
+   }
+
+   .sneaker__wrapper{
+      display: flex;
+      flex-direction: row;
+      grid-column: 1/3;
+      grid-row: 1/2;
+      justify-content: space-evenly;
+      align-items: center;
+      
+   }
+   
+   .jacket__wrapper{
+      display: flex;
+      flex-direction: row-reverse;
+      grid-column: 1/3;
+      grid-row: 2/3;
+      justify-content: space-around;
+      align-items: center;
+   }
+   
+   .shirt__wrapper{
+      display: flex;
+      grid-column: 1/4;
+      grid-row: 3/4;
+      justify-content: space-around;
+      align-items: center;
+      flex-direction: row;
+   }
+
+   .extra__banner{
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2);
+   }
+
+   .offer{
+      grid-column: 1/3;
+      grid-row: 2/3;
+   }
+
+}

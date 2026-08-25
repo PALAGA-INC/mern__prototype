@@ -1,0 +1,321 @@
+.signup {  
+   animation: .5s cubic-bezier(0.39, 0.58, 0.57, 1) pageShow;
+ }
+.signup{
+   padding: 50px 25px;
+   max-width: 580px;
+   margin: 0 auto; 
+}
+.signup__wrapper{
+   background-color: var(--echo);
+   box-shadow: var(--container__shadow);
+   max-width: 600px;
+   padding: 50px 70px;
+   border-radius: var(--radius);
+}
+.signup h2,
+.signup h3{
+   text-align: center;
+   padding-bottom: 1px;
+}
+.signup h2{
+   font-family: var(--rb__b);
+   font-size: 24px;
+   color: var(--main);
+}
+.signup h2 span{
+   color: var(--alfa);
+}
+.signup h3{
+   font-family: var(--ps__r);
+   font-size: 11px;
+   font-weight: lighter;
+   color: var(--beta);
+   margin-bottom: 40px;
+}
+
+.signup button.google{   
+   background-color: var(--echo);
+   box-shadow: var(--container__shadow);
+   display: flex;
+   width: 100%;
+   justify-content: center;
+   padding: 7px;
+   border-radius: 30px;
+   font-family: var(--ps__b);
+   color: var(--beta);
+   font-size: 12px;
+   line-height: 27px;
+   margin-bottom: 10px;
+}
+.signup button.google img{
+   transform: translateY(5px);
+}
+.signup p{
+   margin: 0 auto;
+   font-family: var(--ps__r);
+   font-size: 11px;
+   color: var(--charlie);
+   background-color: var(--echo);
+   padding: 0 10px;
+   display: flex;
+   max-width: fit-content;
+   z-index: 1;
+   position: relative;
+   margin-bottom: 20px;
+}
+.signup .strike__line{
+   padding: .5px;
+   background-color: var(--charlie);
+   transform: translateY(-27px);
+   margin-bottom: 15px;
+   opacity: 50%;
+   width: 85%;
+   margin: 0 auto;
+}
+.signup .signup__name,
+.signup .signup__email,
+.signup .signup__password,
+.signup .signup__cf__password{
+   display: grid;
+}
+.signup .signup__name label,
+.signup .signup__email label,
+.signup .signup__password label,
+.signup .signup__cf__password label{
+   color: var(--charlie);
+   padding: 4px 28px;
+   font-family: var(--ps__r);
+   font-size: 11.5px;
+}
+
+.signup .signup__name input,
+.signup .signup__email input,
+.signup .signup__password input,
+.signup .signup__cf__password input{
+   background-color: var(--grey);
+   outline: none;
+   border: 0;
+   padding: 12px 28px;
+   display: grid;
+   color: var(--beta);
+   font-family: var(--ps__r);
+   font-size: 12px;
+   border-radius: 30px;
+   margin-bottom: 20px;
+}
+.signup .signup__name input::placeholder,
+.signup .signup__email input::placeholder,
+.signup .signup__password input::placeholder,
+.signup .signup__cf__password input::placeholder{
+   color: var(--charlie);
+   font-family: var(--ps__r);
+   font-size: 12px;
+   transform: translateY(-6%);
+}
+.signup .signup__password{
+   position: relative;
+}
+.signup .signup__password .btn__vb img{
+   position: absolute;
+   bottom: 42%;
+   right: 19px;
+   cursor: pointer;
+}
+.signup .bottom__section{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.signup button.regular{
+   background-color: var(--main);
+   box-shadow: var(--btn__shadow);
+   width: 40%;
+   padding: 11px;
+   border-radius: 25px;
+   font-family: var(--ps__b);
+   color: var(--echo);
+   font-size: 14px;
+   line-height: 17px;
+   margin: 30px 0;
+}
+
+.signup a{
+   color: var(--red);
+   font-family: var(--ps__r);
+   font-size: 11px;
+   padding: 19px;
+   max-width: 50%;
+   text-align: end;
+}
+
+/* media 600px */
+
+@media (max-width : 600px ) {
+   .signup{
+      padding: 20px 25px;
+      max-width: 400px;
+   }
+   .signup__wrapper{
+      max-width: 380px;
+      padding: 40px;
+   }
+   .signup h2{
+      font-size: larger;
+   }
+   .signup h3{
+      font-size: 10px;
+      margin-bottom: 15px;
+   }
+   .signup button.google{    
+      padding: 4px;
+      border-radius: 30px;
+      font-size: 10px;
+      margin-bottom: 10px;
+   }
+   .signup p{
+      font-size: 9px;
+      padding: 0 10px;
+   }
+   .signup .strike__line{
+      padding: .5px;
+      transform: translateY(-25px);
+      width: 85%;
+      margin: 0 auto;
+   }
+   .signup .signup__name label,
+   .signup .signup__email label,
+   .signup .signup__password label,
+   .signup .signup__cf__password label{
+      padding: 3px 25px;
+      font-size: 10px;
+   }
+
+   .signup .signup__name input,
+   .signup .signup__email input,
+   .signup .signup__password input,
+   .signup .signup__cf__password input{
+      padding: 8px 25px;
+      line-height: 17px;
+      font-size: 10px;
+      margin-bottom: 5px;
+   }
+
+   .signup .signup__name input::placeholder,
+   .signup .signup__email input::placeholder,
+   .signup .signup__password input::placeholder,
+   .signup .signup__cf__password input::placeholder{
+      font-size: 10px;
+   }
+
+   .signup .signup__password .btn__vb img{
+      bottom: 27.5%;
+   }
+   .signup .bottom__section{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+   }
+
+   .signup button.regular{
+      padding: 7px;
+      font-size: 12px;
+      margin: 15px 0;
+      width: 45%;
+   }  
+   
+   .signup a{
+      font-size: 10px;
+   }
+   
+}
+
+/* media 320 */
+@media (max-width : 320px ) {
+   .signup{
+      padding: 10px;
+      max-width: 400px;
+   }
+
+   .signup__wrapper{
+      max-width: 380px;
+      padding: 20px;
+   }
+
+   .signup h2{
+      font-size: larger;
+   }
+
+   .signup h3{
+      font-size: 10px;
+      margin-bottom: 15px;
+   }
+
+   .signup button.google{    
+      padding: 7px;
+      border-radius: 30px;
+      font-size: 10px;
+      margin-bottom: 10px;
+   }
+
+
+   .signup p{
+      font-size: 9px;
+      padding: 0 10px;
+   }
+   
+   .signup .strike__line{
+      padding: .5px;
+      transform: translateY(-25px);
+      width: 85%;
+      margin: 0 auto;
+   }
+
+   .signup .signup__name label,
+   .signup .signup__email label,
+   .signup .signup__password label,
+   .signup .signup__cf__password label{
+      padding: 3px 25px;
+      font-size: 10px;
+   }
+
+   .signup .signup__name input,
+   .signup .signup__email input,
+   .signup .signup__password input,
+   .signup .signup__cf__password input{
+      padding: 8px 25px;
+      line-height: 17px;
+      font-size: 10px;
+      margin-bottom: 5px;
+   }
+
+   .signup .signup__name input::placeholder,
+   .signup .signup__email input::placeholder,
+   .signup .signup__password input::placeholder,
+   .signup .signup__cf__password input::placeholder{
+      font-size: 10px;
+   }
+
+   .signup .signup__password .btn__vb img{
+      bottom: 27%;
+   }
+   .signup .bottom__section{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+   }
+
+   .signup button.regular{
+      padding: 7px;
+      font-size: 12px;
+      margin: 15px 0;
+      width: 45%;
+   }  
+   
+   .signup a{
+      font-size: 10px;
+   }
+   
+}

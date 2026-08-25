@@ -1,0 +1,189 @@
+
+
+.create__product__wrapper {
+  overflow: hidden;
+  position: relative;
+  background-color: var(--echo);
+  box-shadow: var(--container__shadow);
+  padding: 50px 60px;
+  border-radius: var(--radius);
+}
+.create__product {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 30px;
+}
+.create__product h2,
+.create__product h3 {
+  text-align: center;
+  padding-bottom: 1px;
+}
+.create__product h2 {
+  font-family: var(--rb__b);
+  font-size: 24px;
+  color: var(--main);
+}
+.create__product h2 span {
+  color: var(--alfa);
+}
+.create__product h3 {
+  font-family: var(--ps__r);
+  font-size: 11px;
+  font-weight: lighter;
+  color: var(--beta);
+  margin-bottom: 40px;
+}
+
+.create__product .string div {
+  display: grid;
+}
+
+.create__product .string label,
+.create__product .variant label,
+.create__product .images label {
+  color: var(--charlie);
+  padding: 4px 28px;
+  font-family: var(--ps__r);
+  font-size: 11.5px;
+}
+.create__product .string input,
+.create__product .string textarea,
+.create__product .string select {
+  background-color: var(--grey);
+  outline: none;
+  border: 0;
+  padding: 12px 28px;
+  display: grid;
+  color: var(--beta);
+  font-family: var(--ps__r);
+  font-size: 12px;
+  border-radius: 19px;
+  margin-bottom: 20px;
+}
+.create__product .string textarea {
+   max-width: 550px;
+   min-width: 100%;
+   width: 100%;
+}
+.create__product .string select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+.create__product .string .description input {
+  height: 200px;
+}
+
+.create__product .variant {
+  display: grid;
+}
+
+.create__product .variant > div{
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+  height: 100%;
+}
+
+.create__product .variant div div, 
+.create__product .variant div input {
+  width: 100px;
+  height: 40px;
+  background-color: var(--grey);
+  margin: 5px;
+  border: 13px var(--grey) solid;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--beta);
+  font-family: var(--ps__r);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.create__product .variant div button {
+   background-color: var(--grey);
+   width: 100px;
+   height: 40px;
+   margin: 5px;
+   border-radius: 5px;
+   overflow: hidden;
+ }
+
+.create__product .variant div button img {
+   width: 100px;
+   height: 40px;
+}
+
+
+
+.create__product .variant div input::placeholder {
+  color: var(--charlie);
+  font-family: var(--ps__r);
+}
+.create__product .variant div input {
+  outline: none;
+  border: 0;
+  padding: 12px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.create__product button.regular {
+  background-color: var(--main);
+  box-shadow: var(--btn__shadow);
+  width: 40%;
+  padding: 11px;
+  border-radius: 25px;
+  font-family: var(--ps__b);
+  color: var(--echo);
+  font-size: 14px;
+  line-height: 17px;
+  margin: 30px 0;
+}
+
+.create__product .images{
+   display: grid;
+}
+
+.create__product .images label{
+   margin: 0;
+}
+.create__product .images .images__wrapper{
+   height: fit-content;
+}
+
+.create__product .images *{
+   margin: 0 5px;
+}
+
+.create__product .images img{
+   position: relative;
+   border-radius: 10px;
+   background-color: var(--grey);
+}
+.create__product .images span{
+   position: relative;
+   left: -3px;
+}
+.create__product .images span img{
+   width: 100px;
+   height: 100px;
+   border-radius: 10px;
+   object-fit: cover;
+}
+.create__product .images span input{
+   width: 100px;
+   height: 100px;
+   color: transparent;
+   position: absolute;
+   left: 0;
+   border-radius: 10px;
+   cursor: pointer;
+}
+.create__product .images span input::-webkit-file-upload-button{
+   visibility: hidden;
+}
+.create__product .images span input:focus{
+   background: rgba(49, 255, 97, 0.112);
+}

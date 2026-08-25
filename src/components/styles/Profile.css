@@ -1,0 +1,168 @@
+.profile {
+   animation: var(--load__basic);
+}
+.profile{
+   width: 100%;
+   max-width: 1200px;
+   margin: 0 auto;
+   display: flex;
+   flex-wrap: wrap-reverse;
+   padding:  50px 20px;
+   justify-content: space-between;
+}
+.profile .right__side{
+   width: 100%;
+   max-width: 400px;
+   background-color: #0d1c23;
+   padding: 30px 50px;
+   border-radius: var(--radius);
+   box-shadow: var(--container__shadow);
+}
+.title__avatar{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 30px;
+}
+.title__avatar h3{
+   color: var(--secondary);
+   max-width: 50%;
+   font-size: 18px;
+}
+.profile .right__side .user__avatar{
+   background-color: var(--alfa);
+   border: 1px solid var(--secondary);
+}
+.profile .user__avatar{
+   width: 80px;
+   height: 80px;
+   margin: 0 auto;
+   border-radius: 50%;
+   overflow: hidden;
+   position: relative;
+   cursor: pointer;
+}
+.profile .user__avatar img.image__avatar{
+   width: 100%;
+   object-fit: cover;
+   cursor: pointer;
+}
+.profile .user__avatar img.icon__avatar{
+   width: 100%;
+   object-fit: cover;
+   cursor: pointer;
+}
+.profile .user__avatar input{
+   position: absolute;
+   left: 0;
+   width: 100%;
+   background: transparent;
+   cursor: pointer;
+}
+.profile .user__avatar span input::-webkit-file-upload-button{
+   visibility: hidden;
+}
+.profile .user__avatar span input::before{
+   content: '';
+   display: inline-block;
+   outline: none;
+   cursor: pointer;
+}
+.profile .user__avatar span input:focus{
+   background: transparent;
+}
+.profile .user__avatar span{
+   position: absolute;
+   bottom: -100%;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(255, 255, 255, 0.257);
+   transition: 0.4s ease-in-out;
+   display: flex;
+   justify-content: center;
+}
+.profile .user__avatar:hover span{
+   bottom: 0;
+}
+.profile .field__name,
+.profile .field__email,
+.profile .field__password,
+.profile .field__cf__password{
+   display: grid;
+}
+.profile label{
+   color: var(--charlie);
+   padding: 4px 28px;
+   font-family: var(--ps__r);
+   font-size: 11.5px;
+}
+.profile input{
+   background-color: var(--grey);
+   outline: none;
+   border: 0;
+   padding: 12px 28px;
+   display: grid;
+   color: var(--beta);
+   font-family: var(--ps__r);
+   font-size: 12px;
+   border-radius: 30px;
+   margin-bottom: 15px;
+}
+.profile input::placeholder{
+   color: var(--charlie);
+   font-family: var(--ps__r);
+   font-size: 12px;
+   transform: translateY(-6%);
+}
+.profile .field__password {
+   position: relative;
+}
+.profile .field__password .btn__vb img {
+   position: absolute;
+   bottom: 38%;
+   right: 19px;
+   cursor: pointer;
+}
+.profile .field__cf__password{
+   margin-bottom: 50px;
+}
+.profile .button__update button {
+   background-color: var(--secondary);
+   padding: 11px 20px;
+   border-radius: 25px;
+   font-family: var(--ps__b);
+   font-size: 14px;
+   font-weight: 500;
+   line-height: 17px;
+   margin: 15px 0;
+   line-height: 25px;
+   color: var(--green);
+}
+.profile .strike__line{
+   padding: .5px;
+   background-color: var(--charlie);
+   opacity: 50%;
+   margin: 0 auto;
+   margin-top: 15px;
+}
+
+.left__side{
+   background-color: var(--delta);
+   width: 50%;
+   border-radius: var(--radius);
+   padding: 30px;
+}
+.customers{
+   border-collapse: collapse;
+   width: 100%;
+}
+
+.customers td,
+.customers th{
+   border: 1px solid var(--alfa);
+   padding: 8px;
+   text-align: left;
+}
+
+
